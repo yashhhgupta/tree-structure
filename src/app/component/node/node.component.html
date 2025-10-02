@@ -1,0 +1,13 @@
+<li>
+  {{ isRoot ? "" : "-" }}
+  {{ currentNode }}
+  <ul *ngIf="getChildren(currentNode).length > 0" class="list">
+    <app-node
+      *ngFor="let child of getChildren(currentNode)"
+      [currentNode]="child"
+      [input]="input"
+      [isRoot]="false"
+    >
+    </app-node>
+  </ul>
+</li>

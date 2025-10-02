@@ -1,0 +1,9 @@
+<ul class="tree-container">
+  <app-node 
+    *ngFor="let root of roots" 
+    [currentNode]="root" 
+    [input]="input"
+    [isRoot]="true"
+    >
+  </app-node>
+</ul>
